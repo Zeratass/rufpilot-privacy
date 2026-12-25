@@ -1,136 +1,82 @@
-<!doctype html>
-<html lang="de">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
-  <meta name="description" content="Datenschutzerklärung und privacy policy für RufPilot von Zeratas.">
-  <title>RufPilot · Datenschutz · Privacy</title>
-  <style>
-    :root { --bg:#121417; --card:#1a1d24; --gold:#d4af37; --text:#f4f1e8; --muted:#b8bbc4; --line:#40391f; }
-    * { box-sizing:border-box; }
-    body { margin:0; background:radial-gradient(circle at 15% 0%,#292416 0,transparent 38rem),var(--bg); color:var(--text); font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif; }
-    main { width:min(900px,calc(100% - 32px)); margin:48px auto; }
-    header,section { background:rgba(26,29,36,.92); border:1px solid var(--line); border-radius:24px; padding:clamp(22px,5vw,42px); margin-bottom:22px; box-shadow:0 18px 50px rgba(0,0,0,.18); }
-    header { border-top:3px solid var(--gold); }
-    h1,h2,h3 { line-height:1.25; }
-    h1 { margin:0 0 8px; font-size:clamp(30px,6vw,48px); }
-    h2 { color:var(--gold); margin-top:0; }
-    h3 { margin-bottom:6px; }
-    p,li { color:var(--muted); }
-    strong { color:var(--text); }
-    a { color:var(--gold); overflow-wrap:anywhere; }
-    nav { display:flex; gap:16px; margin-top:20px; flex-wrap:wrap; }
-    nav a { text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:7px 15px; }
-    .meta { font-size:14px; }
-    ul { padding-left:22px; }
-    footer { text-align:center; color:var(--muted); padding:12px; font-size:14px; }
-    @media (max-width:520px) { main { margin:20px auto; } header,section { border-radius:18px; } }
-  </style>
-</head>
-<body>
-<main>
-  <header>
-    <h1>RufPilot</h1>
-    <strong>Datenschutzerklärung · Privacy Policy</strong>
-    <p>Entwickler / Developer: <strong>Zeratas</strong><br>
-    App-Version / App version: <strong>1.2.0</strong><br>
-    Stand / Last updated: <strong>25. Dezember 2026 / 25 December 2026</strong></p>
-    <p class="meta">Diese Seite enthält dieselben Datenschutzinformationen auf Deutsch und Englisch. Es werden keine Cookies, Analysedienste oder Tracker eingesetzt.<br>This page provides the same privacy information in German and English. It uses no cookies, analytics or trackers.</p>
-    <nav aria-label="Sprachnavigation / Language navigation"><a href="#deutsch">Deutsch</a><a href="#english">English</a></nav>
-  </header>
-
-  <section id="deutsch" lang="de">
-    <h2>Datenschutzerklärung</h2>
-    <h3>1. Verantwortlicher und Kontakt</h3>
-    <p>Verantwortlich für die App RufPilot ist <strong>Zeratas</strong>. Bei Fragen zum Datenschutz oder zur App wende dich an <a href="mailto:support@zeratas.at">support@zeratas.at</a>.</p>
-
-    <h3>2. Grundsatz: lokale Speicherung ohne eigenen Internetzugriff</h3>
-    <p>RufPilot ist auf lokale Verarbeitung ausgelegt. Die App enthält <strong>keine Werbung, keine Telemetrie, keine Analyse-Tracker und keine Cloud-Speicherung</strong>. Sie deklariert keine <code>INTERNET</code>- oder <code>ACCESS_NETWORK_STATE</code>-Berechtigung; das Release-Manifest entfernt diese Berechtigungen zusätzlich, falls Abhängigkeiten sie einbringen sollten.</p>
-    <p>Es werden durch Zeratas keine Nutzerkonten, Nutzungsstatistiken oder Standortdaten erhoben. Es findet keine automatische Übertragung von Profilen, Rufnummern, Zeitplänen oder Einstellungen an Zeratas statt.</p>
-
-    <h3>3. Lokal gespeicherte Inhalte</h3>
-    <p>Folgende Inhalte werden ausschließlich im privaten App-Speicher auf deinem Gerät gespeichert:</p>
-    <ul>
-      <li>Profilnamen und Zielrufnummern,</li>
-      <li>gewählte Umleitungsarten, Wochentage, Datumsbereiche und Uhrzeiten,</li>
-      <li>Anzahl und Abstand von Wiederholungsversuchen,</li>
-      <li>Ausführungsmodus, Benachrichtigungseinstellungen und Akzentfarbe,</li>
-      <li>der lokale Pro-Status sowie technische Informationen zum letzten angestoßenen Vorgang.</li>
-    </ul>
-    <p>Die Android-Sicherung von App-Daten ist deaktiviert. Beim Deinstallieren der App werden diese lokalen App-Daten gelöscht. Einzelne Profile und Zeitpläne kannst du auch direkt in der App löschen.</p>
-
-    <h3>4. Rufumleitungen und Telefonie</h3>
-    <p>RufPilot erzeugt GSM-MMI-Codes für die Umleitungsarten 21, 61, 62 und 67. Je nach Einstellung wird die Telefon-App mit dem Code geöffnet oder der Code nach deiner Bestätigung direkt als Anruf gestartet. Die Umleitung wird technisch durch dein Gerät, die Telefon-App und deinen Mobilfunkanbieter verarbeitet. Dabei gelten auch die Datenschutzbestimmungen deines Anbieters.</p>
-    <p>RufPilot zeichnet keine Telefonate auf, liest keine Kontakte oder Anruflisten aus und speichert keinen bestätigten Netzstatus. Ob eine Umleitung aktiv ist, kann ausschließlich die Statusabfrage des Anbieters zuverlässig anzeigen.</p>
-
-    <h3>5. Berechtigungen und Android-Funktionen</h3>
-    <ul>
-      <li><strong>Anrufe tätigen (<code>CALL_PHONE</code>):</strong> nur erforderlich, wenn du den Direktmodus verwendest. Der Telefon-App-Modus kommt ohne diese Berechtigung aus.</li>
-      <li><strong>Benachrichtigungen (<code>POST_NOTIFICATIONS</code>):</strong> für fällige Zeitpläne, Wiederholungen und die manuelle Fehlermeldung.</li>
-      <li><strong>Exakte Alarme (<code>SCHEDULE_EXACT_ALARM</code>):</strong> für möglichst pünktliche Zeitplan- und Wiederholungsbenachrichtigungen.</li>
-      <li><strong>Neustart-Empfang (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> zum erneuten Registrieren lokaler Zeitpläne nach Neustart, Zeit- oder Zeitzonenänderung.</li>
-    </ul>
-    <p>Das optionale Startbildschirm-Widget zeigt das ausgewählte Profil an und führt eine Aktion erst nach Bestätigung aus. Es überträgt keine Daten.</p>
-
-    <h3>6. Pro-Kauf und freiwillige Spenden</h3>
-    <p>Der dauerhafte Pro-Einmalkauf und freiwillige Spenden werden vollständig von der <strong>Google-Play-Store-App</strong> über Google Play Billing abgewickelt. RufPilot erhält Produkt- und Kaufstatusinformationen, aber <strong>keine Kreditkarten-, Bank- oder sonstigen Zahlungsdaten</strong>. Spenden schalten keine Zusatzfunktionen frei. Für die Verarbeitung durch Google gilt die <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.</p>
-
-    <h3>7. Support, Diagnosebericht und externe Links</h3>
-    <p>GitHub, die Zeratas-Entwicklerseite und diese Datenschutzseite werden erst geöffnet, wenn du den entsprechenden Eintrag auswählst. Dabei stellt dein Browser beziehungsweise die Play-Store-App eine eigene Verbindung her; RufPilot benötigt dafür keine Internetberechtigung.</p>
-    <p>Ein Diagnosebericht wird nur auf deine ausdrückliche Aktion lokal erzeugt. Er enthält App- und Geräteinformationen, lokale Farb-/Einstellungsdaten und aktuelle Protokolle des eigenen App-Prozesses. Protokolle können technische Details zu Vorgängen enthalten. Prüfe den Bericht und mögliche persönliche Angaben in deiner E-Mail-App vor dem Senden. Eine Übertragung erfolgt erst, wenn du die E-Mail selbst absendest.</p>
-
-    <h3>8. Deine Rechte und Datensicherheit im Play Store</h3>
-    <p>Da Zeratas keine Profile oder sonstigen personenbezogenen App-Daten auf eigenen Servern speichert, kannst du lokale Inhalte direkt auf deinem Gerät kontrollieren und löschen. Für Auskunft oder sonstige Datenschutzanfragen genügt eine E-Mail an <a href="mailto:support@zeratas.at">support@zeratas.at</a>.</p>
-    <p>Die vorgesehene Angabe für das Play-Datensicherheitsformular lautet: <strong>keine Erhebung und keine Weitergabe von Daten durch die App</strong>. Die Verarbeitung durch deinen Mobilfunkanbieter, Google Play oder eine von dir gewählte E-Mail-/Browser-App erfolgt eigenständig durch den jeweiligen Anbieter.</p>
-  </section>
-
-  <section id="english" lang="en">
-    <h2>Privacy Policy</h2>
-    <h3>1. Controller and contact</h3>
-    <p><strong>Zeratas</strong> is responsible for the RufPilot app. For privacy or app questions, contact <a href="mailto:support@zeratas.at">support@zeratas.at</a>.</p>
-
-    <h3>2. Principle: local storage without app internet access</h3>
-    <p>RufPilot is designed for local processing. The app contains <strong>no ads, telemetry, analytics trackers or cloud storage</strong>. It declares no <code>INTERNET</code> or <code>ACCESS_NETWORK_STATE</code> permission; the release manifest additionally removes these permissions if a dependency were to introduce them.</p>
-    <p>Zeratas does not create user accounts or collect usage statistics or location data. Profiles, phone numbers, schedules and settings are never automatically transmitted to Zeratas.</p>
-
-    <h3>3. Content stored locally</h3>
-    <p>Only the following content is stored in the app’s private storage on your device:</p>
-    <ul>
-      <li>profile names and destination phone numbers,</li>
-      <li>selected forwarding types, weekdays, date ranges and times,</li>
-      <li>retry count and interval,</li>
-      <li>execution mode, notification settings and accent color,</li>
-      <li>local Pro status and technical information about the last action started.</li>
-    </ul>
-    <p>Android backup of app data is disabled. Uninstalling the app deletes its local app data. You can also delete individual profiles and schedules within the app.</p>
-
-    <h3>4. Call forwarding and telephony</h3>
-    <p>RufPilot generates GSM MMI codes for forwarding types 21, 61, 62 and 67. Depending on your settings, the phone app opens with the code or the code is started directly as a call after your confirmation. Your device, phone app and mobile provider process the forwarding request. Your provider’s own privacy terms also apply.</p>
-    <p>RufPilot does not record calls, read contacts or call logs, or store a confirmed network status. Only the provider’s status query can reliably show whether forwarding is active.</p>
-
-    <h3>5. Permissions and Android features</h3>
-    <ul>
-      <li><strong>Make phone calls (<code>CALL_PHONE</code>):</strong> required only for direct mode. Phone-app mode works without it.</li>
-      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> used for due schedules, retries and manual failure reporting.</li>
-      <li><strong>Exact alarms (<code>SCHEDULE_EXACT_ALARM</code>):</strong> used for schedule and retry notifications as close to the selected time as possible.</li>
-      <li><strong>Boot completion (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> used to register local schedules again after a restart, time change or timezone change.</li>
-    </ul>
-    <p>The optional home-screen widget displays the selected profile and performs an action only after confirmation. It transmits no data.</p>
-
-    <h3>6. Pro purchase and voluntary donations</h3>
-    <p>The permanent Pro one-time purchase and voluntary donations are handled entirely by the <strong>Google Play Store app</strong> through Google Play Billing. RufPilot receives product and purchase-status information but <strong>no credit-card, bank or other payment details</strong>. Donations unlock no additional features. Google’s processing is governed by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-
-    <h3>7. Support, diagnostic report and external links</h3>
-    <p>GitHub, the Zeratas developer page and this privacy page open only when you select the corresponding entry. Your browser or Play Store app then establishes its own connection; RufPilot needs no internet permission for this.</p>
-    <p>A diagnostic report is generated locally only after your explicit action. It contains app/device information, local color/settings data and recent logs from the app’s own process. Logs can contain technical details about actions. Review the report and any personal information in your email app before sending. Transmission occurs only if you send the email yourself.</p>
-
-    <h3>8. Your rights and Play Data safety</h3>
-    <p>Because Zeratas stores no profiles or other personal app data on its own servers, you can control and delete local content directly on your device. For access or other privacy requests, email <a href="mailto:support@zeratas.at">support@zeratas.at</a>.</p>
-    <p>The intended Play Data safety declaration is: <strong>no data collected or shared by the app</strong>. Your mobile provider, Google Play or an email/browser app you choose processes data independently under the respective provider’s terms.</p>
-  </section>
-
-  <footer>© 2026 Zeratas · RufPilot · <a href="https://github.com/Zeratass/rufpilot-privacy">GitHub</a></footer>
-</main>
-</body>
-</html>
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="dark" name="color-scheme"/><meta content="#111315" name="theme-color"/><meta name="description" content="Datenschutzerklärung und Privacy Policy für RufPilot von Zeratas."/><title>Datenschutz · RufPilot · Zeratas</title><style>
+:root {
+  --bg:#111315; --card:#1b1f22; --card-soft:#202427; --gold:#d4af37;
+  --gold-soft:#e7ca6c; --text:#f4f4f2; --muted:#bdc1c4; --line:#3c3b31;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  margin:0; color:var(--text); background:var(--bg);
+  background-image:radial-gradient(circle at 50% -120px, rgba(212,175,55,.10), transparent 420px);
+  font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+}
+main { max-width:920px; margin:auto; padding:36px 20px 56px; }
+.hero { padding:8px 2px 24px; }
+.brand { display:flex; align-items:center; gap:12px; color:var(--gold-soft); font-size:.82rem; font-weight:750; letter-spacing:.18em; }
+.brand-mark {
+  display:grid; place-items:center; width:42px; height:42px; border:1px solid var(--gold);
+  border-radius:12px; color:var(--gold); background:rgba(212,175,55,.07);
+  font-size:.78rem; letter-spacing:.04em;
+}
+.eyebrow { margin:30px 0 8px; color:var(--gold-soft); font-size:.78rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; }
+h1,h2,h3 { line-height:1.25; }
+h1 { max-width:760px; margin:0 0 14px; color:var(--gold); font-size:clamp(2rem,6vw,3.15rem); letter-spacing:-.035em; }
+h2 { margin:0 0 10px; color:var(--gold); font-size:1.65rem; }
+h3 { margin:34px 0 10px; color:var(--gold); font-size:1.08rem; }
+.intro { max-width:680px; margin:0; color:var(--muted); font-size:1.05rem; }
+.meta { display:flex; flex-wrap:wrap; gap:8px 20px; margin-top:20px; color:var(--muted); font-size:.92rem; }
+nav {
+  position:sticky; top:12px; z-index:2; display:flex; gap:8px; margin:0 0 20px; padding:8px;
+  border:1px solid var(--line); border-radius:16px; background:rgba(27,31,34,.96);
+  box-shadow:0 10px 30px rgba(0,0,0,.18);
+}
+nav a { flex:1; padding:10px 16px; border-radius:10px; color:var(--gold-soft); font-weight:650; text-align:center; text-decoration:none; }
+nav a:hover,nav a:focus-visible { background:var(--card-soft); }
+.lang {
+  scroll-margin-top:92px; margin:20px 0; padding:26px; border:1px solid var(--line);
+  border-top:3px solid var(--gold); border-radius:18px; background:var(--card);
+  box-shadow:0 16px 40px rgba(0,0,0,.12);
+}
+.section-intro { padding-bottom:22px; border-bottom:1px solid var(--line); }
+p,li,address { color:var(--text); }
+p { margin:0 0 13px; }
+p:last-child { margin-bottom:0; }
+ul { margin:0 0 13px; padding-left:22px; }
+li { margin:6px 0; }
+address { font-style:normal; }
+a { color:var(--gold-soft); overflow-wrap:anywhere; text-underline-offset:3px; }
+a:focus-visible { outline:2px solid var(--gold-soft); outline-offset:4px; border-radius:3px; }
+code { padding:.12em .35em; border-radius:5px; background:rgba(255,255,255,.055); color:var(--gold-soft); overflow-wrap:anywhere; }
+footer { padding:12px 4px 0; color:var(--muted); text-align:center; font-size:.9rem; }
+@media (max-width:520px) {
+  main { padding:20px 12px 40px; }
+  .hero { padding:4px 2px 20px; }
+  .lang { padding:20px 17px; border-radius:16px; }
+  nav { top:8px; }
+  h3 { margin-top:30px; }
+}
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style></head><body><main><header class="hero"><div class="brand"><span aria-hidden="true" class="brand-mark">RP</span><span>ZERATAS</span></div><p class="eyebrow">Datenschutz / Privacy</p><h1>RufPilot</h1><p class="intro">Informationen zur lokalen Verarbeitung von Rufumleitungs-Profilen, Berechtigungen und zu deinen Rechten.</p><div class="meta"><span>Stand: 25. Dezember 2026</span><span>Version 1.2.0</span></div></header><nav aria-label="Sprachnavigation / Language navigation"><a href="#deutsch">Deutsch</a><a href="#english">English</a><a href="#impressum">Impressum</a><a href="#legal-notice">Legal notice</a></nav><section class="lang" id="deutsch" lang="de"><h2>Datenschutzerklärung</h2><p class="section-intro">RufPilot · Rufumleitungs-Assistent</p><h3>1. Verantwortlicher und Kontakt</h3><p>Verantwortlich für die durch Zeratas verarbeiteten Daten ist:<br/><strong>Michael Hoppel</strong> (Zeratas)<br/>Satzergraben 9<br/>2193 Wilfersdorf<br/>Österreich<br/>E-Mail: <a href="mailto:support@zeratas.at">support@zeratas.at</a></p><h3>2. Grundsatz: lokale Speicherung ohne eigenen Internetzugriff</h3><p>RufPilot ist auf lokale Verarbeitung ausgelegt. Die App enthält <strong>keine Werbung, keine Telemetrie, keine Analyse-Tracker und keine Cloud-Speicherung</strong>. Sie deklariert keine <code>INTERNET</code>- oder <code>ACCESS_NETWORK_STATE</code>-Berechtigung; das Release-Manifest entfernt diese Berechtigungen zusätzlich, falls Abhängigkeiten sie einbringen sollten.</p><p>Es werden durch Zeratas keine Nutzerkonten, Nutzungsstatistiken oder Standortdaten erhoben. Es findet keine automatische Übertragung von Profilen, Rufnummern, Zeitplänen oder Einstellungen an Zeratas statt.</p><h3>3. Lokal gespeicherte Inhalte</h3><p>Folgende Inhalte werden ausschließlich im privaten App-Speicher auf deinem Gerät gespeichert:</p><ul>
+<li>Profilnamen und Zielrufnummern,</li>
+<li>gewählte Umleitungsarten, Wochentage, Datumsbereiche und Uhrzeiten,</li>
+<li>Anzahl und Abstand von Wiederholungsversuchen,</li>
+<li>Ausführungsmodus, Benachrichtigungseinstellungen und Akzentfarbe,</li>
+<li>der lokale Pro-Status sowie technische Informationen zum letzten angestoßenen Vorgang.</li>
+</ul><p>Die Android-Sicherung von App-Daten ist deaktiviert. Beim Deinstallieren der App werden diese lokalen App-Daten gelöscht. Einzelne Profile und Zeitpläne kannst du auch direkt in der App löschen.</p><h3>4. Rufumleitungen und Telefonie</h3><p>RufPilot erzeugt GSM-MMI-Codes für die Umleitungsarten 21, 61, 62 und 67. Je nach Einstellung wird die Telefon-App mit dem Code geöffnet oder der Code nach deiner Bestätigung direkt als Anruf gestartet. Die Umleitung wird technisch durch dein Gerät, die Telefon-App und deinen Mobilfunkanbieter verarbeitet. Dabei gelten auch die Datenschutzbestimmungen deines Anbieters.</p><p>RufPilot zeichnet keine Telefonate auf, liest keine Kontakte oder Anruflisten aus und speichert keinen bestätigten Netzstatus. Ob eine Umleitung aktiv ist, kann ausschließlich die Statusabfrage des Anbieters zuverlässig anzeigen.</p><h3>5. Berechtigungen und Android-Funktionen</h3><ul>
+<li><strong>Anrufe tätigen (<code>CALL_PHONE</code>):</strong> nur erforderlich, wenn du den Direktmodus verwendest. Der Telefon-App-Modus kommt ohne diese Berechtigung aus.</li>
+<li><strong>Benachrichtigungen (<code>POST_NOTIFICATIONS</code>):</strong> für fällige Zeitpläne, Wiederholungen und die manuelle Fehlermeldung.</li>
+<li><strong>Exakte Alarme (<code>SCHEDULE_EXACT_ALARM</code>):</strong> für möglichst pünktliche Zeitplan- und Wiederholungsbenachrichtigungen.</li>
+<li><strong>Neustart-Empfang (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> zum erneuten Registrieren lokaler Zeitpläne nach Neustart, Zeit- oder Zeitzonenänderung.</li>
+</ul><p>Das optionale Startbildschirm-Widget zeigt das ausgewählte Profil an und führt eine Aktion erst nach Bestätigung aus. Es überträgt keine Daten.</p><h3>6. Pro-Kauf und freiwillige Spenden</h3><p>Der dauerhafte Pro-Einmalkauf und freiwillige Spenden werden vollständig von der <strong>Google-Play-Store-App</strong> über Google Play Billing abgewickelt. RufPilot erhält Produkt- und Kaufstatusinformationen, aber <strong>keine Kreditkarten-, Bank- oder sonstigen Zahlungsdaten</strong>. Spenden schalten keine Zusatzfunktionen frei. Für die Verarbeitung durch Google gilt die <a href="https://policies.google.com/privacy" rel="noopener">Datenschutzerklärung von Google</a>.</p><h3>7. Support, Diagnosebericht und externe Links</h3><p>GitHub, die Zeratas-Entwicklerseite und diese Datenschutzseite werden erst geöffnet, wenn du den entsprechenden Eintrag auswählst. Dabei stellt dein Browser beziehungsweise die Play-Store-App eine eigene Verbindung her; RufPilot benötigt dafür keine Internetberechtigung.</p><p>Ein Diagnosebericht wird nur auf deine ausdrückliche Aktion lokal erzeugt. Er enthält App- und Geräteinformationen, lokale Farb-/Einstellungsdaten und aktuelle Protokolle des eigenen App-Prozesses. Protokolle können technische Details zu Vorgängen enthalten. Prüfe den Bericht und mögliche persönliche Angaben in deiner E-Mail-App vor dem Senden. Eine Übertragung erfolgt erst, wenn du die E-Mail selbst absendest.</p><p>Support-E-Mails und Anhänge bewahren wir nur so lange auf, wie dies für Bearbeitung, Nachverfolgung, Nachweis- oder gesetzliche Aufbewahrungspflichten erforderlich ist.</p><h3>8. Bereitstellung dieser Datenschutzseite über GitHub Pages</h3><p>Diese Datenschutzseite wird über GitHub Pages bereitgestellt. Beim Aufruf wird deine IP-Adresse von GitHub zu Sicherheitszwecken protokolliert und gespeichert. GitHub kann außerdem technische Zugriffsdaten wie Zeitpunkt, aufgerufene Seite sowie Browser-, Geräte- und Sitzungsinformationen verarbeiten. Soweit Zeratas diese Bereitstellung verantwortet, beruht sie auf dem berechtigten Interesse an einer sicheren und zuverlässigen Bereitstellung der gesetzlichen Informationen gemäß Art. 6 Abs. 1 lit. f DSGVO.</p><p>Einzelheiten zu Zwecken, Speicherdauer, Empfängern, Rechten und möglichen Drittlandübermittlungen findest du in der <a href="https://docs.github.com/site-policy/privacy-policies/github-privacy-statement" rel="noopener">GitHub-Datenschutzerklärung</a>. Die ausdrückliche Information zur IP-Protokollierung bei GitHub Pages ist in der <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" rel="noopener">GitHub-Pages-Dokumentation</a> beschrieben.</p><h3>9. Deine Rechte und Datensicherheit im Play Store</h3><p>Im gesetzlichen Rahmen hast du gegenüber Zeratas insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen. Zur Ausübung genügt eine Nachricht an <a href="mailto:support@zeratas.at">support@zeratas.at</a>.</p><p>Da Zeratas keine Profile oder sonstigen personenbezogenen App-Daten auf eigenen Servern speichert, kannst du lokale Inhalte direkt auf deinem Gerät kontrollieren und löschen. Außerdem kannst du dich bei der österreichischen Datenschutzbehörde beschweren: <a href="https://www.dsb.gv.at/" rel="noopener">www.dsb.gv.at</a>. Für zahlungsbezogene Daten, die Google in eigener Verantwortung verarbeitet, wende dich zusätzlich an Google. Eine ausschließlich automatisierte Entscheidungsfindung einschließlich Profiling findet durch Zeratas nicht statt.</p><p>Die vorgesehene Angabe für das Play-Datensicherheitsformular lautet: <strong>keine Erhebung und keine Weitergabe von Daten durch die App</strong>. Die Verarbeitung durch deinen Mobilfunkanbieter, Google Play oder eine von dir gewählte E-Mail-/Browser-App erfolgt eigenständig durch den jeweiligen Anbieter.</p></section><section class="lang" id="english" lang="en"><h2>Privacy Policy</h2><p class="section-intro">RufPilot · Call forwarding assistant</p><h3>1. Controller and contact</h3><p>The controller for data processed by Zeratas is:<br/><strong>Michael Hoppel</strong> (Zeratas)<br/>Satzergraben 9<br/>2193 Wilfersdorf<br/>Austria<br/>Email: <a href="mailto:support@zeratas.at">support@zeratas.at</a></p><h3>2. Principle: local storage without app internet access</h3><p>RufPilot is designed for local processing. The app contains <strong>no ads, telemetry, analytics trackers or cloud storage</strong>. It declares no <code>INTERNET</code> or <code>ACCESS_NETWORK_STATE</code> permission; the release manifest additionally removes these permissions if a dependency were to introduce them.</p><p>Zeratas does not create user accounts or collect usage statistics or location data. Profiles, phone numbers, schedules and settings are never automatically transmitted to Zeratas.</p><h3>3. Content stored locally</h3><p>Only the following content is stored in the app's private storage on your device:</p><ul>
+<li>profile names and destination phone numbers,</li>
+<li>selected forwarding types, weekdays, date ranges and times,</li>
+<li>retry count and interval,</li>
+<li>execution mode, notification settings and accent color,</li>
+<li>local Pro status and technical information about the last action started.</li>
+</ul><p>Android backup of app data is disabled. Uninstalling the app deletes its local app data. You can also delete individual profiles and schedules within the app.</p><h3>4. Call forwarding and telephony</h3><p>RufPilot generates GSM MMI codes for forwarding types 21, 61, 62 and 67. Depending on your settings, the phone app opens with the code or the code is started directly as a call after your confirmation. Your device, phone app and mobile provider process the forwarding request. Your provider's own privacy terms also apply.</p><p>RufPilot does not record calls, read contacts or call logs, or store a confirmed network status. Only the provider's status query can reliably show whether forwarding is active.</p><h3>5. Permissions and Android features</h3><ul>
+<li><strong>Make phone calls (<code>CALL_PHONE</code>):</strong> required only for direct mode. Phone-app mode works without it.</li>
+<li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> used for due schedules, retries and manual failure reporting.</li>
+<li><strong>Exact alarms (<code>SCHEDULE_EXACT_ALARM</code>):</strong> used for schedule and retry notifications as close to the selected time as possible.</li>
+<li><strong>Boot completion (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> used to register local schedules again after a restart, time change or timezone change.</li>
+</ul><p>The optional home-screen widget displays the selected profile and performs an action only after confirmation. It transmits no data.</p><h3>6. Pro purchase and voluntary donations</h3><p>The permanent Pro one-time purchase and voluntary donations are handled entirely by the <strong>Google Play Store app</strong> through Google Play Billing. RufPilot receives product and purchase-status information but <strong>no credit-card, bank or other payment details</strong>. Donations unlock no additional features. Google's processing is governed by the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p><h3>7. Support, diagnostic report and external links</h3><p>GitHub, the Zeratas developer page and this privacy page open only when you select the corresponding entry. Your browser or Play Store app then establishes its own connection; RufPilot needs no internet permission for this.</p><p>A diagnostic report is generated locally only after your explicit action. It contains app/device information, local color/settings data and recent logs from the app's own process. Logs can contain technical details about actions. Review the report and any personal information in your email app before sending. Transmission occurs only if you send the email yourself.</p><p>We retain support emails and attachments only as long as necessary for processing, follow-up, documentation or statutory retention obligations.</p><h3>8. Provision of this privacy page through GitHub Pages</h3><p>This privacy page is provided through GitHub Pages. When you visit it, GitHub logs and stores your IP address for security purposes. GitHub may also process technical access data such as the time, requested page and browser, device and session information. Where Zeratas is responsible for this provision, it is based on the legitimate interest in securely and reliably providing statutory information under Article 6(1)(f) GDPR.</p><p>Details about purposes, retention, recipients, rights and possible third-country transfers are available in the <a href="https://docs.github.com/site-policy/privacy-policies/github-privacy-statement" rel="noopener">GitHub Privacy Statement</a>. GitHub's specific notice on IP logging for GitHub Pages is included in the <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" rel="noopener">GitHub Pages documentation</a>.</p><h3>9. Your rights and Play Data safety</h3><p>Subject to applicable law, you have rights against Zeratas including access, rectification, erasure, restriction of processing, data portability and objection to processing based on legitimate interests. To exercise them, contact <a href="mailto:support@zeratas.at">support@zeratas.at</a>.</p><p>Because Zeratas stores no profiles or other personal app data on its own servers, you can control and delete local content directly on your device. You may also lodge a complaint with the Austrian Data Protection Authority: <a href="https://www.dsb.gv.at/" rel="noopener">www.dsb.gv.at</a>. For payment-related data processed by Google under its own responsibility, also contact Google. Zeratas does not carry out solely automated decision-making, including profiling.</p><p>The intended Play Data safety declaration is: <strong>no data collected or shared by the app</strong>. Your mobile provider, Google Play or an email/browser app you choose processes data independently under the respective provider's terms.</p></section><section class="lang" id="impressum" lang="de"><h2>Impressum</h2><p>Medieninhaber, Herausgeber und für diese Website verantwortliche Person:<br/><strong>Michael Hoppel</strong><br/>Satzergraben 9<br/>2193 Wilfersdorf<br/>Österreich<br/>E-Mail: <a href="mailto:support@zeratas.at">support@zeratas.at</a><br/>Telefon: <a href="tel:+4369914848337">+43 699 14848337</a></p><p>Es besteht keine Firmenbuchzugehörigkeit und keine Gewerbeanmeldung; eine UID und eine WKO-Mitgliedschaft liegen nicht vor.</p></section><section class="lang" id="legal-notice" lang="en"><h2>Legal notice</h2><p>Operator, publisher and person responsible for this website:<br/><strong>Michael Hoppel</strong><br/>Satzergraben 9<br/>2193 Wilfersdorf<br/>Austria<br/>Email: <a href="mailto:support@zeratas.at">support@zeratas.at</a><br/>Phone: <a href="tel:+4369914848337">+43 699 14848337</a></p><p>There is no company-register entry or trade licence; no VAT ID or WKO membership exists.</p></section><footer>Zeratas · Michael Hoppel · <a href="mailto:support@zeratas.at">support@zeratas.at</a></footer></main></body></html>
